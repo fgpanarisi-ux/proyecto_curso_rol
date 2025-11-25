@@ -1,9 +1,15 @@
 const hamburger = document.getElementById("hamburger");
 const menu = document.getElementById("menu");
+const botonInfo = document.getElementById("boton-info"); //  botón nuevo
 
 hamburger.addEventListener("click", () => {
     hamburger.classList.toggle("activo");
     menu.classList.toggle("activo");
+});
+
+//  Acción del botón
+botonInfo.addEventListener("click", () => {
+    alert("¡Gracias por visitar el mundo del rol!");
 });
 
 
