@@ -62,7 +62,7 @@ h1, h2, h3, h4, h5, h6 {
     transform: translateY(-10px) rotate(-45deg);
 }
 
-/* MENÚ */
+/* PARA MOVIL */
 #menu {
     list-style: none;
     margin: 0;
@@ -97,6 +97,7 @@ h1, h2, h3, h4, h5, h6 {
     }
 
     #menu {
+        display: flex;/*SIEMPRE VISIBLE EN PC*/
         position: static;
         background: none;
         display: flex;
@@ -168,3 +169,4 @@ footer {
 .btn-menu:hover {
     background: #d3a4ff;
 }
+
